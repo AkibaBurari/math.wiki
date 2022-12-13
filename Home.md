@@ -1,1 +1,1 @@
-Welcome to the math wiki!
+ここは中学数学の問題を扱うページです。
