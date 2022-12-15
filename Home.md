@@ -4,6 +4,8 @@
 
 中1 正負の数（加法）https://github.com/AkibaBurari/math/wiki/seifu-kaho
 
+中1 正負の数（減法）https://github.com/AkibaBurari/math/wiki/seif-genpo
+
 ## 問題の作り方
 
 【超基礎編】Pythonで中学 数学の問題を自動作成する方法 - Qiita https://qiita.com/akiba_burari/items/f8a11cf0533b889e0af3
