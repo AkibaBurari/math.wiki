@@ -126,9 +126,46 @@
 1. ( - 4.7 ) - ( + 2.5 )
 
 ***
+## 減法（分数）
 
+### 1
 
+1. $$\biggl( +\frac { 2 } { 9 } \biggr) - \biggl( +\frac { 4 } { 5 } \biggr)$$
 
+1. $$\biggl( +\frac { 9 } { 2 } \biggr) - \biggl( -\frac { 8 } { 8 } \biggr)$$
 
+1. $$\biggl( -\frac { 6 } { 6 } \biggr) - \biggl( -\frac { 8 } { 1 } \biggr)$$
 
+1. $$\biggl( -\frac { 7 } { 7 } \biggr) - \biggl( +\frac { 7 } { 4 } \biggr)$$
 
+### 2
+
+1. $$\biggl( +\frac { 1 } { 3 } \biggr) - \biggl( +\frac { 8 } { 7 } \biggr)$$
+
+1. $$\biggl( +\frac { 4 } { 7 } \biggr) - \biggl( -\frac { 1 } { 2 } \biggr)$$
+
+1. $$\biggl( -\frac { 2 } { 7 } \biggr) - \biggl( -\frac { 9 } { 1 } \biggr)$$
+
+1. $$\biggl( -\frac { 9 } { 7 } \biggr) - \biggl( +\frac { 1 } { 7 } \biggr)$$
+
+### 3
+
+1. $$\biggl( +\frac { 8 } { 3 } \biggr) - \biggl( +\frac { 9 } { 6 } \biggr)$$
+
+1. $$\biggl( +\frac { 1 } { 4 } \biggr) - \biggl( -\frac { 2 } { 1 } \biggr)$$
+
+1. $$\biggl( -\frac { 7 } { 7 } \biggr) - \biggl( -\frac { 7 } { 8 } \biggr)$$
+
+1. $$\biggl( -\frac { 7 } { 4 } \biggr) - \biggl( +\frac { 1 } { 3 } \biggr)$$
+
+### 4
+
+1. $$\biggl( +\frac { 1 } { 9 } \biggr) - \biggl( +\frac { 2 } { 6 } \biggr)$$
+
+1. $$\biggl( +\frac { 7 } { 7 } \biggr) - \biggl( -\frac { 7 } { 6 } \biggr)$$
+
+1. $$\biggl( -\frac { 1 } { 7 } \biggr) - \biggl( -\frac { 9 } { 8 } \biggr)$$
+
+1. $$\biggl( -\frac { 2 } { 6 } \biggr) - \biggl( +\frac { 2 } { 9 } \biggr)$$
+
+***
